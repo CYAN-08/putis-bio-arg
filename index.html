@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>普蒂斯生物研究所 - 内部管理系统</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-bg">
+    <div class="terminal-window">
+        <div class="header">
+            <span class="logo">⚕️ PUTIS BIO</span>
+            <span class="status">SYSTEM: SECURE</span>
+        </div>
+        
+        <div class="content">
+            <h2>员工身份验证</h2>
+            <p class="sub-text">警告：未授权访问将触发安保协议。</p>
+            
+            <form id="loginForm" onsubmit="return handleLogin(event)">
+                <input type="text" id="username" placeholder="工号 / ID" required autocomplete="off">
+                <input type="password" id="password" placeholder="访问密钥" required>
+                <button type="submit">[ 接入系统 ]</button>
+            </form>
+            
+            <div id="errorMsg" class="error-msg"></div>
+        </div>
+
+        <div class="footer">
+            © 1999-2004 Putis Bioengineering. All Rights Reserved.<br>
+            <small>Version 4.0.2 // Last Audit: FAILED</small>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

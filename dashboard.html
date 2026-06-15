@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>普蒂斯 - 实验体 J-113 档案</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-bg">
+    <nav class="top-bar">
+        <span>🔒 当前用户: ADMIN</span>
+        <span>📍 区域: B4-地下实验室</span>
+        <button onclick="location.href='index.html'" class="btn-logout">断开连接</button>
+    </nav>
+
+    <main class="file-container">
+        <div class="file-header">
+            <h1>📂 实验体档案: J-113 ("Jed")</h1>
+            <span class="tag tag-red">⚠️ 状态: 失控/在逃</span>
+        </div>
+
+        <div class="grid-layout">
+            <!-- 左侧：基础数据 -->
+            <section class="panel">
+                <h3>生理参数</h3>
+                <table>
+                    <tr><td>录入日期</td><td>1999.03.14</td></tr>
+                    <tr><td>神经链接</td><td>脊椎 T7-T8 (Prometheus v.2)</td></tr>
+                    <tr><td>左臂义体</td><td>HYDRA-7 [力量: 300%]</td></tr>
+                    <tr><td>痛觉阻断</td><td>98% (⚠️ 波动中)</td></tr>
+                </table>
+                
+                <div class="alert-box">
+                    ⚠️ <strong>异常报告:</strong> 对象在麻醉状态下反复提及“手指”、“燃烧”。<br>
+                    建议：增加镇静剂剂量，检查记忆清洗进度。
+                </div>
+            </section>
+
+            <!-- 右侧：事故记录 -->
+            <section class="panel">
+                <h3>🚨 最终事故记录 (2004.11.05)</h3>
+                <pre class="log-text">
+[23:41] 警报：B4区冷却液泄漏。
+[23:42] 警报：J-113 生命体征消失... 
+[23:42] 错误：J-113 生命体征消失... 
+[23:43] 错误：J-113 正在移动。速度：40km/h。
+[23:43] 错误：J-113 正在移动。速度：65km/h。
+[23:44] 🔴 紧急协议：收容失败。
+[23:44] 备注：他切开了防爆门。用牙齿。
+[23:45] 系统离线。
+                </pre>
+            </section>
+        </div>
+
+        <!-- 隐藏线索区 -->
+        <div class="hidden-zone" id="glitchZone">
+            <p>如果你能看到这行字，说明你还在监控范围内。</p>
+            <p>不要相信入职手册。<br>不要喝食堂的水。<br>不要回头。</p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
